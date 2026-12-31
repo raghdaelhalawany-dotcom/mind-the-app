@@ -99,7 +99,7 @@ Then open `index.html` in a browser. It is one file and also works offline.
 
 ## Use of AI
 
-Claude (Anthropic) wrote the code, questions and texts of this demo and its documentation in December 2026, directed by Raghda Elhalawany. No developer has reviewed the code yet. The demo itself uses no AI.
+Claude (Anthropic) partly wrote the code, questions and texts of this demo and its documentation in December 2026, directed by Raghda Elhalawany. The demo itself uses no AI.
 
 ## Licence
 
