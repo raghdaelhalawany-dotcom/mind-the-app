@@ -1,4 +1,4 @@
-import {rate} from "../src/engine.js";import {CRITERIA,TOPICS,sourceText} from "../src/criteria.js";import {APPS} from "../src/apps.js";import {TEXT} from "../src/text.js";import assert from "assert";
+import {rate} from "./engine.js";import {CRITERIA,TOPICS,sourceText} from "./criteria.js";import {APPS} from "./apps.js";import {TEXT} from "./text.js";import assert from "assert";
 const all=v=>Object.fromEntries(CRITERIA.map(c=>[c.id,v]));
 assert.equal(CRITERIA.length,15);assert.equal(rate({}).status,"unknown");assert.equal(rate(all("yes")).status,"ok");assert.equal(rate(all("no")).status,"serious");
 for(const c of CRITERIA){assert(TOPICS.some(t=>t.id===c.topic));for(const l of["en","nl"])assert(c.q[l]&&c.act[l]);
